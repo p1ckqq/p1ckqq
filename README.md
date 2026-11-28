@@ -3,8 +3,8 @@
 ###
 
 <div align="left">
-  <img src="https://github-readme-stats-qilm.vercel.app/api?username=p1ckqq&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=omni&locale=en&hide_border=true&order=1&show=prs_merged&hide=issues" height="200" alt="stats graph"  />
-  <img src="https://github-readme-stats-qilm.vercel.app/api/top-langs?username=p1ckqq&locale=en&hide_title=false&layout=donut&langs_count=6&theme=omni&hide_border=true&order=2" height="200" alt="languages graph"  />
+  <img src="https://github-readme-stats-qilm.vercel.app/api?username=p1ckqq&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&bg_color=ADD8E6&title_color=0B3D91&text_color=0A2A43&icon_color=0A66C2&ring_color=0EA5E9&locale=en&hide_border=true&order=1&show=prs_merged&hide=issues" height="200" alt="stats graph"  />
+  <img src="https://github-readme-stats-qilm.vercel.app/api/top-langs?username=p1ckqq&locale=en&hide_title=false&layout=donut&langs_count=6&bg_color=ADD8E6&title_color=0B3D91&text_color=0A2A43&hide_border=true&order=2" height="200" alt="languages graph"  />
 </div>
 
 ###
@@ -78,12 +78,12 @@ Hyprland rice on Arch — glass, live wallpapers, Material You colors.
 
 <picture>
   <source
-    srcset="https://github-readme-stats-qilm.vercel.app/api/wakatime?username=p1ckqq&theme=omni&layout=compact&hide_border=true"
+    srcset="https://github-readme-stats-qilm.vercel.app/api/wakatime?username=p1ckqq&bg_color=ADD8E6&title_color=0B3D91&text_color=0A2A43&layout=compact&hide_border=true"
     media="(prefers-color-scheme: dark)"
   />
   <img
     alt="WakaTime stats"
-    src="https://github-readme-stats-qilm.vercel.app/api/wakatime?username=p1ckqq&theme=omni&layout=compact&hide_border=true"
+    src="https://github-readme-stats-qilm.vercel.app/api/wakatime?username=p1ckqq&bg_color=ADD8E6&title_color=0B3D91&text_color=0A2A43&layout=compact&hide_border=true"
   />
 </picture>
 -->
