@@ -1,4 +1,4 @@
-<h2 align="left">Hi there 👋! My name is p1ckq and I'm a 15 y.o. developer &amp; Linux enthusiast;</h2>
+<h2 align="left">My name is p1ckq and I'm a 15 y.o. developer &amp; Linux enthusiast;</h2>
 
 ###
 
