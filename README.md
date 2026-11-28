@@ -1,3 +1,14 @@
+<h2 align="left">Hi there 👋! My name is p1ckq and I'm a 15 y.o. developer &amp; Linux enthusiast &gt;_&lt;</h2>
+
+###
+
+<div align="left">
+  <img src="https://github-readme-stats-qilm.vercel.app/api?username=p1ckqq&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=omni&locale=en&hide_border=true&order=1&show=prs_merged&hide=issues" height="200" alt="stats graph"  />
+  <img src="https://github-readme-stats-qilm.vercel.app/api/top-langs?username=p1ckqq&locale=en&hide_title=false&layout=donut&langs_count=6&theme=omni&hide_border=true&order=2" height="200" alt="languages graph"  />
+</div>
+
+###
+
 <div align="center">
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -36,3 +47,43 @@
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 </div>
+
+###
+
+## 🧑‍💻 About me
+
+- 🎂 15 y.o. developer
+- 🎓 Learning **Kotlin** & **Java**, writing small tools in **Python**
+- 🐧 Daily driving **Arch Linux** with **Hyprland** on Wayland
+- 📦 My dotfiles: [p1ckqq/dotfiles](https://github.com/p1ckqq/dotfiles)
+
+## 🚀 Featured project
+
+### [dotfiles](https://github.com/p1ckqq/dotfiles)
+
+Hyprland rice on Arch — glass, live wallpapers, Material You colors.
+
+`Python` · `QML` · `Lua` · `Shell`
+
+## 📫 Contact
+
+- GitHub: [@p1ckqq](https://github.com/p1ckqq)
+- Telegram: `@your_username` <!-- замени на свой ник или удали строку -->
+
+<!--
+## ⏱️ WakaTime (опционально)
+
+Появится, когда настроишь WakaTime (см. инструкцию в чате).
+Замени `p1ckqq` на свой WakaTime username.
+
+<picture>
+  <source
+    srcset="https://github-readme-stats-qilm.vercel.app/api/wakatime?username=p1ckqq&theme=omni&layout=compact&hide_border=true"
+    media="(prefers-color-scheme: dark)"
+  />
+  <img
+    alt="WakaTime stats"
+    src="https://github-readme-stats-qilm.vercel.app/api/wakatime?username=p1ckqq&theme=omni&layout=compact&hide_border=true"
+  />
+</picture>
+-->
